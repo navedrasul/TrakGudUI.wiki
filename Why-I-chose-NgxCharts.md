@@ -9,4 +9,5 @@ We talk all day about the facts and numbers and trends. It drills down to the co
 > PS. in most of the scenarios I would choose **ng2-charts** for its considerably smaller size and a reasonably nice design-language. (I still consider **NgxCharts** to be visually more refined)
 
 This was a really tough choice to make (for the given scenario). "But I've made my decision!" 😜
+
 **Enjoy!** 🙂👍🏼
